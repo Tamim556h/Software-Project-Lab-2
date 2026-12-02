@@ -27,6 +27,7 @@ dist/
 
 # Docker and generated files
 *.log
+*.tsbuildinfo
 
 # Environment
 .env.*

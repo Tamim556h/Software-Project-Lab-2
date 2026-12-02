@@ -1,0 +1,200 @@
+:root {
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+.dashboard {
+  display: grid;
+  min-height: 100vh;
+  padding: 32px 20px;
+  place-items: center;
+}
+
+.health-card {
+  width: min(100%, 620px);
+  padding: 32px;
+  border: 1px solid #e1e7f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgb(23 32 51 / 8%);
+}
+
+.health-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e9edf4;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #5268d8;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.35rem, 4vw, 1.8rem);
+  letter-spacing: -0.035em;
+}
+
+.overall,
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.overall {
+  padding: 8px 11px;
+  border-radius: 999px;
+  background: #f0f2f7;
+  color: #505b70;
+  font-size: 0.82rem;
+  font-weight: 650;
+  text-transform: capitalize;
+}
+
+.overall--healthy {
+  background: #e8f7ef;
+  color: #147a45;
+}
+
+.overall--unhealthy,
+.overall--unavailable {
+  background: #fff0ed;
+  color: #b6382a;
+}
+
+.status-list {
+  margin: 8px 0 0;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 58px;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.status-row dt {
+  color: #48536a;
+  font-weight: 550;
+}
+
+.status-row dd {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+
+.status {
+  color: #68748a;
+}
+
+.status--connected {
+  color: #147a45;
+}
+
+.status--disconnected {
+  color: #b6382a;
+}
+
+.status__dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.test-result {
+  min-width: 24px;
+  text-align: right;
+}
+
+.error-message {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #fff0ed;
+  color: #8d2b21;
+  font-size: 0.88rem;
+}
+
+.error-message p {
+  margin: 0;
+}
+
+.error-message p + p {
+  margin-top: 6px;
+}
+
+.refresh-button {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 24px;
+  border: 0;
+  border-radius: 9px;
+  background: #5268d8;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 650;
+  transition: background 120ms ease;
+}
+
+.refresh-button:hover:not(:disabled) {
+  background: #4055c2;
+}
+
+.refresh-button:focus-visible {
+  outline: 3px solid #aeb9fa;
+  outline-offset: 3px;
+}
+
+.refresh-button:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+@media (max-width: 480px) {
+  .dashboard {
+    padding: 20px 14px;
+  }
+
+  .health-card {
+    padding: 24px 20px;
+  }
+
+  .health-card__header {
+    flex-direction: column;
+    gap: 14px;
+  }
+}
