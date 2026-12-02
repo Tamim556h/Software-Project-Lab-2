@@ -1,0 +1,8 @@
+#!/mnt/1de95a4a-6b76-40c5-920a-aa2d6227ed62/Books/Semester5/SPL2/Condux/backend/venv/bin/python
+# -*- coding: utf-8 -*-
+import re
+import sys
+from pip._internal.cli.main import cli
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.exit(cli())
