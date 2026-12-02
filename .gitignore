@@ -1,0 +1,36 @@
+.env
+**/.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Docker and generated files
+*.log
+
+# Environment
+.env.*
+!.env.example
+
+# OS
+.DS_Store
