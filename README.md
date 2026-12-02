@@ -1,4 +1,3 @@
-# Condux Full-Stack Communication Test
 
 Use these steps to verify communication from the React frontend through FastAPI
 to PostgreSQL. Run commands from the repository root unless a different
